@@ -1,0 +1,17 @@
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\bin\Debug\net8.0-windows\tiket pembelian bus.exe
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\bin\Debug\net8.0-windows\tiket pembelian bus.deps.json
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\bin\Debug\net8.0-windows\tiket pembelian bus.runtimeconfig.json
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\bin\Debug\net8.0-windows\tiket pembelian bus.dll
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\bin\Debug\net8.0-windows\tiket pembelian bus.pdb
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\obj\Debug\net8.0-windows\tiket_pembelian_bus.Form1.resources
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\obj\Debug\net8.0-windows\tiket_pembelian_bus.Properties.Resources.resources
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\obj\Debug\net8.0-windows\tiket pembelian bus.csproj.GenerateResource.cache
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\obj\Debug\net8.0-windows\tiket pembelian bus.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\obj\Debug\net8.0-windows\tiket pembelian bus.AssemblyInfoInputs.cache
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\obj\Debug\net8.0-windows\tiket pembelian bus.AssemblyInfo.cs
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\obj\Debug\net8.0-windows\tiket pembelian bus.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\obj\Debug\net8.0-windows\tiket pembelian bus.dll
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\obj\Debug\net8.0-windows\refint\tiket pembelian bus.dll
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\obj\Debug\net8.0-windows\tiket pembelian bus.pdb
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\obj\Debug\net8.0-windows\tiket pembelian bus.genruntimeconfig.cache
+C:\Users\LENOVO\source\repos\tiket pembelian bus\tiket pembelian bus\obj\Debug\net8.0-windows\ref\tiket pembelian bus.dll
